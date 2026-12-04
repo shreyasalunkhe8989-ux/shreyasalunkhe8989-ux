@@ -1,4 +1,4 @@
-# Hi there, I'm Shreya Salunkhe! 👋
+#  I'm Shreya Salunkhe! 👋
 
 I am an aspiring software developer passionate about building web applications and learning new technologies.
 
@@ -19,4 +19,4 @@ I am an aspiring software developer passionate about building web applications a
 ![Shreya's GitHub stats](https://vercel.app)
 
 ### 📫 Connect with Me
-**Email:**ाsalunkheshreya8989@gmail.com
+**Email:**salunkheshreya8989@gmail.com
