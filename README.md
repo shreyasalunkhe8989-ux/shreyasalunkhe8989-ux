@@ -31,7 +31,8 @@
 
 ➡️ Explore all my repositories
 
-## 📊 GitHub Statistics
+
+📊 GitHub Statistics
 
 <div align="center">
 
@@ -40,6 +41,7 @@
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasalunkhe8989-ux&layout=compact&theme=midnight-purple&hide_border=true" width="48%" />
 
 </div>
+
 🐍 Contribution Activity
 <div align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
