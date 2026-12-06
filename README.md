@@ -30,13 +30,17 @@
 
 
 ➡️ Explore all my repositories
-📊 GitHub Statistics
+
+## 📊 GitHub Statistics
+
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=shreyasalunkhe8989-ux&show_icons=true&theme=midnight-purple&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasalunkhe8989-ux&layout=compact&theme=midnight-purple&hide_border=true" alt="Top languages" />
-</div><div align="center">
-  <img src="https://streak-stats.demolab.com?user=shreyasalunkhe8989-ux&theme=midnight-purple&hide_border=true" alt="GitHub contribution streak" />
-</div>🐍 Contribution Activity
+
+<img src="https://github-readme-stats.vercel.app/api?username=shreyasalunkhe8989-ux&show_icons=true&theme=midnight-purple&hide_border=true" width="48%" />
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasalunkhe8989-ux&layout=compact&theme=midnight-purple&hide_border=true" width="48%" />
+
+</div>
+🐍 Contribution Activity
 <div align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation" />
 </div>📫 Let's Connect
