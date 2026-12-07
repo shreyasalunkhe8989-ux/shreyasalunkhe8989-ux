@@ -1,5 +1,5 @@
 <div align="center">👋 Hey, I'm Shreya Salunkhe
-💜 Full Stack Developer | Frontend Developer | Python Learner | Android Developer
+💜 Full Stack Developer | Frontend and Backend Developer | Python Learner | Android Developer
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=9B5DE5&center=true&vCenter=true&width=720&lines=Learning+%26+Building+Every+Day;Turning+Ideas+Into+Digital+Experiences;Frontend+%7C+Backend+%7C+Databases;Exploring+Android+Development" alt="Animated typing introduction" /><img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-8A2BE2?style=for-the-badge" alt="Full Stack Development" />
 <img src="https://img.shields.io/badge/Currently-Learning-00C853?style=for-the-badge" alt="Currently learning" /></div>🚀 About Me
 - 🌱 I’m learning and building projects in Frontend and Full Stack Development.
